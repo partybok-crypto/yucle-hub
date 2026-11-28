@@ -90,8 +90,8 @@
     "u": "https://towel-jokbo-production.up.railway.app/print"
    },
    {
-    "t": "포장 촬영 기기 상태·최근 촬영",
-    "u": "https://towel-jokbo-production.up.railway.app/api/admin/packing"
+    "t": "포장 촬영 관리 (기기 상태·최근 사진·원격 시험)",
+    "u": "https://towel-jokbo-production.up.railway.app/packing"
    }
   ]
  },
