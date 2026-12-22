@@ -320,6 +320,15 @@ dialog button.pri{background:var(--blue);color:#fff;border-color:var(--blue)}
 :root[data-theme="dark"] .chg.stale{color:#fde68a;background:#4a3410}
 :root[data-theme="dark"] .lnode.mid{background:#173826;color:#bbf7d0}
 :root[data-theme="dark"]{color-scheme:dark}:root[data-theme="dark"] .tcard .star{background:rgba(245,166,35,.22);color:#f5c35a}:root[data-theme="dark"] .tcard .star.on{background:rgba(245,166,35,.4);color:#ffd36b}:root[data-theme="dark"] .tcard .nt{background:rgba(59,130,246,.28);color:#8fb8ff}
+#sw-review{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:12px 0 20px;padding:16px;color:var(--text);font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+#sw-review summary{cursor:pointer;font-weight:750;font-size:16px}
+#sw-review small{display:block;color:var(--sub);font-size:12px;font-weight:500}
+#sw-review .candidates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px}
+#sw-review article{background:var(--chip);padding:14px;border-radius:12px}
+#sw-review b{display:block;margin:0 0 4px}
+#sw-review p{margin:12px 0}
+#sw-review dt{font-weight:700;margin-top:8px}
+#sw-review dd{margin:0;color:var(--sub)}
 </style>
 </head>
 <body>
@@ -357,6 +366,19 @@ dialog button.pri{background:var(--blue);color:#fff;border-color:var(--blue)}
   </div>
 
   <div id="archView" hidden>
+    <details id="sw-review" open>
+      <summary>세탁공장 소프트웨어 · 저작권 등록 검토<small>2026. 12. 22. 기준 · 후보 2건 · 신청 전</small></summary>
+      <p>현장 기록을 공유하는 여러 앱 중에서 기능이 한 프로그램 안에 구현된 두 가지를 우선 선정했습니다. 두 건에 전체 시스템이 포함되지는 않습니다.</p>
+      <div class="candidates">
+        <article><b>01　공장 전광판 · 생산 관제</b>수거·포장·근태 기록을 모아 진행 상황을 보여 줍니다. 전광판 안에서 처리하는 세탁물 찾기와 발견 기록도 검토 범위에 포함합니다.</article>
+        <article><b>02　배송 경로 · 기사 수거 관리</b>관리자의 코스 편성과 기사별 방문 순서, 수거량 입력, 운행 종료를 하나의 앱에서 처리합니다. 별도 현장 배송 입력 앱은 제외합니다.</article>
+      </div>
+      <dl>
+        <dt>별도 검토할 현장 프로그램</dt><dd>출퇴근, 건조기, 포장 입력, 라벨 출력, 수건 족보, 배송 입력, 현황지 출력, 생산성 보고</dd>
+        <dt>이번 두 건에서 제외한 업무</dt><dd>재무·정산, 영업, 마케팅, 회사전화·클레임, AI 전화상담, 고객용 견적·결제, 업무 허브</dd>
+      </dl>
+      <small>검토 기준은 실제 실행 구조와 기능 범위입니다. 신청 전 해당 버전과 창작자, 권리 귀속을 확인해야 합니다. 등록기관의 심사 결과에 따라 범위가 달라질 수 있습니다.</small>
+    </details>
     <div class="bar"><span style="color:var(--sub);font-size:14px">프로그램별 데이터 흐름 구조도 (누르면 새 창)</span></div>
     <div class="grid" id="aList"></div>
   </div>
@@ -2066,7 +2088,7 @@ let recent=load("hub_recent",[]);
 function pushRecent(n){recent=[n,...recent.filter(x=>x!==n)].slice(0,6);save("hub_recent",recent)}
 const chip=p=>`<a class="fchip" data-n="${esc(p.n)}" href="${esc(p.u)}"><div class="ic">${p.i||"🔗"}</div><span>${esc(p.n)}</span></a>`;
 const isMob=()=>matchMedia("(max-width:600px)").matches;
-let tab="전체", view=location.hash==="#data"?"flow":load("hub_view","links"), sgrp="전체", mapFocus=null, edit=false, status={}, tag="전체";
+let tab="전체", view=location.hash==="#sw-review"?"arch":location.hash==="#data"?"flow":load("hub_view","links"), sgrp="전체", mapFocus=null, edit=false, status={}, tag="전체";
 let shotMode=load("hub_shot",null)||(matchMedia("(max-width:600px)").matches?"m":"pc");
 let mapSub="teams", sfavs=load("hub_sfavs",["Railway","GitHub","Google 스프레드시트","Claude (claude.ai)"]);
 if(view==="flow"){view="map";mapSub="cards"}
