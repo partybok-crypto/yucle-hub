@@ -31,5 +31,5 @@
 - 데이터 흐름 항목을 고쳐서 설명을 다시 확인했다면 flow_part의 해당 항목에 `v:"YYYY-MM-DD"`를 넣어 점검일을 갱신한다.
 - 메일 받는 곳은 마케팅OS의 EMAIL_TO(sinijini1@naver.com). 알림 테스트: `python tools/notify.py`
 - `archify/` : Archify 스킬(tt-a1i)로 만든 구조도 HTML(delivery-flow, packing-flow). links.json에 분류 `구조도`(watch:false)로 등록. 새로 만들 땐 `node ~/.claude/skills/archify/bin/archify.mjs finalize dataflow <json> 링크허브/archify/<이름>.html --quality showcase`(AUTO 폴더에서 실행), 만든 뒤 `archify/*.json` 영수증은 지운다. 코드가 바뀌어도 자동 갱신 안 됨.
-- 구조도 원본 정의는 `AUTO/.archify/build/gen.py`(gen_head+gen_body)이고 `python gen.py`가 프로그램별 JSON을 만든다. 2026-10-31 전 프로그램 코드와 대조해 최신화함. 프로그램 구조가 바뀌면 gen_body.py를 고쳐 다시 만든다.
+- 구조도 원본 정의는 `AUTO/.archify/build/gen.py`(gen_head+gen_body)이고 `python gen.py`가 프로그램별 JSON을 만든다. 2026-12-30 전 프로그램 코드와 대조해 최신화함(10-31 이후 커밋이 있던 10개 프로그램, 에이전트로 병렬 대조). 한 단계(열)에 노드는 최대 5개, 흐름 라벨이 겹치면 검증 실패하므로 노드 11~14개·흐름 13개 안팎으로 유지하고 넘치면 노드를 합친다. 프로그램 구조가 바뀌면 gen_body.py를 고쳐 다시 만든다.
 - 구조도 점검 알림: `tools/archify_check.py`(monitor.py가 매일 호출), 마지막 대조일은 `tools/archify_verified.json`의 verified. 대조일+30일마다 그 이후 코드가 바뀐 프로그램을 메일. 구조도를 코드와 다시 대조했으면 verified 날짜를 오늘로 고칠 것.

@@ -5203,7 +5203,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <!-- Main Diagram -->
     <div class="diagram-container" data-detail-level="read"
          data-preset-badge-editorial-plate="ARCHIFY / 도판 04">
-      <svg viewBox="0 0 853 512" data-reader-fit="intrinsic-height" role="img" lang="ko" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-motion-choreography="stream">
+      <svg viewBox="0 0 853 626" data-reader-fit="intrinsic-height" role="img" lang="ko" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-motion-choreography="stream">
         <title id="archify-diagram-title">건조기 관리 데이터 흐름</title>
         <desc id="archify-diagram-description">Archify로 생성한 데이터플로우 다이어그램입니다.</desc>
         <!-- Definitions -->
@@ -5229,26 +5229,27 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Data Stages -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="0" x="16" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="0" x="16" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="100" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">01 / 입력·원본</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="1" x="231" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="1" x="231" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="315" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">02 / 건조기 서버</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="2" x="446" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="2" x="446" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="530" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">03 / 저장</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="3" x="661" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="3" x="661" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="745" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">04 / 읽는 곳</text>
 
         <!-- Flow paths -->
-        <path data-edge-from="att" data-edge-to="srv" data-edge-label="출근자 읽기" data-edge-key="0" data-edge-id="f0" data-composition-points="156,157;207.5,157;207.5,256;259,256" d="M 156 157 L 207.5 157 L 207.5 256 L 259 256" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="cust" data-edge-to="srv" data-edge-label="거래처 읽기" data-edge-key="1" data-edge-id="f1" data-composition-points="156,385;207.5,385;207.5,286;259,286" d="M 156 385 L 207.5 385 L 207.5 286 L 259 286" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="tab" data-edge-to="srv" data-edge-label="투입·완료" data-edge-key="2" data-edge-id="f2" data-composition-points="156,271;259,271" d="M 156 271 L 259 271" class="a-emphasis" data-animate="edge" style="--step:2" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="srv" data-edge-to="db" data-edge-label="진행 기록" data-edge-key="3" data-edge-id="f3" data-composition-points="315,302;315,356" d="M 315 302 L 315 356" class="a-emphasis" data-animate="edge" style="--step:3" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="srv" data-edge-to="log" data-edge-label="완료 기록" data-edge-key="4" data-edge-id="f4" data-composition-points="371,271;422.5,271;422.5,157;474,157" d="M 371 271 L 422.5 271 L 422.5 157 L 474 157" class="a-emphasis" data-animate="edge" style="--step:4" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="log" data-edge-to="board" data-edge-label="읽기" data-edge-key="5" data-edge-id="f5" data-composition-points="586,148;689,148" d="M 586 148 L 689 148" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="log" data-edge-to="fin" data-edge-label="읽기" data-edge-key="6" data-edge-id="f6" data-composition-points="586,166;637.5,166;637.5,271;689,271" d="M 586 166 L 637.5 166 L 637.5 271 L 689 271" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="att" data-edge-to="srv" data-edge-label="출근자 읽기" data-edge-key="0" data-edge-id="f0" data-composition-points="156,157;207.5,157;207.5,248.5;259,248.5" d="M 156 157 L 207.5 157 L 207.5 248.5 L 259 248.5" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="cust" data-edge-to="srv" data-edge-label="거래처 읽기" data-edge-key="1" data-edge-id="f1" data-composition-points="156,385;207.5,385;207.5,278.5;259,278.5" d="M 156 385 L 207.5 385 L 207.5 278.5 L 259 278.5" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="claim" data-edge-to="srv" data-edge-label="클레임 읽기" data-edge-key="2" data-edge-id="f2" data-composition-points="156,499;207.5,499;207.5,293.5;259,293.5" d="M 156 499 L 207.5 499 L 207.5 293.5 L 259 293.5" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="tab" data-edge-to="srv" data-edge-label="투입·완료" data-edge-key="3" data-edge-id="f3" data-composition-points="156,263.5;259,263.5" d="M 156 263.5 L 259 263.5" class="a-emphasis" data-animate="edge" style="--step:3" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="srv" data-edge-to="db" data-edge-label="진행 기록" data-edge-key="4" data-edge-id="f4" data-composition-points="315,309.5;315,356" d="M 315 309.5 L 315 356" class="a-emphasis" data-animate="edge" style="--step:4" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="srv" data-edge-to="log" data-edge-label="완료 기록" data-edge-key="5" data-edge-id="f5" data-composition-points="371,271;422.5,271;422.5,157;474,157" d="M 371 271 L 422.5 271 L 422.5 157 L 474 157" class="a-emphasis" data-animate="edge" style="--step:5" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="log" data-edge-to="board" data-edge-label="읽기" data-edge-key="6" data-edge-id="f6" data-composition-points="586,148;689,148" d="M 586 148 L 689 148" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="log" data-edge-to="fin" data-edge-label="읽기" data-edge-key="7" data-edge-id="f7" data-composition-points="586,166;637.5,166;637.5,271;689,271" d="M 586 166 L 637.5 166 L 637.5 271 L 689 271" class="a-default" data-animate="edge" style="--step:7" stroke-width="1.4" marker-end="url(#arrowhead)"/>
 
         <!-- Nodes -->
         <g id="node-att" data-node-id="att" data-node-label="근태입력 시트" tabindex="0" role="button" aria-label="근태입력 시트 포커스, 출근 작업자, 01 / 입력·원본" aria-pressed="false" data-node-kind="external" data-node-sublabel="출근 작업자" data-node-tag="30초 캐시" data-node-context="01 / 입력·원본">
@@ -5267,7 +5268,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <g id="node-tab" data-node-id="tab" data-node-label="건조기 태블릿" tabindex="0" role="button" aria-label="건조기 태블릿 포커스, 투입·완료·덜마름, 01 / 입력·원본" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="투입·완료·덜마름" data-node-context="01 / 입력·원본">
           <title>건조기 태블릿 · 투입·완료·덜마름 · 01 / 입력·원본</title>
           <rect x="44" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="44" y="242" width="112" height="58" rx="6" class="c-frontend" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <rect x="44" y="242" width="112" height="58" rx="6" class="c-frontend" data-animate="node" style="--step:3" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(50 248) scale(0.6875)">
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
@@ -5291,11 +5292,24 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="fine" x="100" y="403" class="t-external" font-size="7" text-anchor="middle">180초 캐시</text>
         </g>
 
+        <g id="node-claim" data-node-id="claim" data-node-label="클레임이력 탭" tabindex="0" role="button" aria-label="클레임이력 탭 포커스, 최근 30일 클레임 배너, 01 / 입력·원본" aria-pressed="false" data-node-kind="external" data-node-sublabel="최근 30일 클레임 배너" data-node-tag="180초 캐시" data-node-context="01 / 입력·원본">
+          <title>클레임이력 탭 · 최근 30일 클레임 배너 · 01 / 입력·원본 · 180초 캐시</title>
+          <rect x="44" y="470" width="112" height="58" rx="6" class="c-mask"/>
+          <rect x="44" y="470" width="112" height="58" rx="6" class="c-external" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(50 476) scale(0.6875)">
+            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
+            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="102" y="491" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">클레임이력 탭</text>
+          <text data-detail="context" x="100" y="507" class="t-muted" font-size="7" text-anchor="middle">최근 30일 클레임 배너</text>
+        <text data-detail="fine" x="100" y="517" class="t-external" font-size="7" text-anchor="middle">180초 캐시</text>
+        </g>
+
         <g id="node-srv" data-node-id="srv" data-node-label="건조기 서버" tabindex="0" role="button" aria-label="건조기 서버 포커스, 관리자 PIN 설정, 02 / 건조기 서버" aria-pressed="false" data-node-kind="backend" data-node-sublabel="관리자 PIN 설정" data-node-context="02 / 건조기 서버">
           <title>건조기 서버 · 관리자 PIN 설정 · 02 / 건조기 서버</title>
-          <rect x="259" y="240" width="112" height="62" rx="6" class="c-mask"/>
-          <rect x="259" y="240" width="112" height="62" rx="6" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(265 246) scale(0.6875)">
+          <rect x="259" y="232.5" width="112" height="77" rx="6" class="c-mask"/>
+          <rect x="259" y="232.5" width="112" height="77" rx="6" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(265 238.5) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="315" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">건조기 서버</text>
@@ -5305,7 +5319,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <g id="node-db" data-node-id="db" data-node-label="건조기 DB" tabindex="0" role="button" aria-label="건조기 DB 포커스, /data 볼륨 dryer.db·재시도 큐, 02 / 건조기 서버" aria-pressed="false" data-node-kind="database" data-node-sublabel="/data 볼륨 dryer.db·재시도 큐" data-node-tag="진행 중 배치" data-node-context="02 / 건조기 서버">
           <title>건조기 DB · /data 볼륨 dryer.db·재시도 큐 · 02 / 건조기 서버 · 진행 중 배치</title>
           <rect x="250" y="356" width="130" height="58" rx="6" class="c-mask"/>
-          <rect x="250" y="356" width="130" height="58" rx="6" class="c-database" data-animate="node" style="--step:4" stroke-width="1.5"/>
+          <rect x="250" y="356" width="130" height="58" rx="6" class="c-database" data-animate="node" style="--step:5" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(256 362) scale(0.6875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
@@ -5318,7 +5332,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <g id="node-log" data-node-id="log" data-node-label="건조기기록 탭" tabindex="0" role="button" aria-label="건조기기록 탭 포커스, 25개 열, 완료 때만 기록, 03 / 저장" aria-pressed="false" data-node-kind="database" data-node-sublabel="25개 열, 완료 때만 기록" data-node-context="03 / 저장">
           <title>건조기기록 탭 · 25개 열, 완료 때만 기록 · 03 / 저장</title>
           <rect x="474" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="474" y="128" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <rect x="474" y="128" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:6" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(480 134) scale(0.6875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
@@ -5330,7 +5344,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <g id="node-board" data-node-id="board" data-node-label="전광판" tabindex="0" role="button" aria-label="전광판 포커스, 포장 준비 상태 계산, 04 / 읽는 곳" aria-pressed="false" data-node-kind="backend" data-node-sublabel="포장 준비 상태 계산" data-node-context="04 / 읽는 곳">
           <title>전광판 · 포장 준비 상태 계산 · 04 / 읽는 곳</title>
           <rect x="689" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="689" y="128" width="112" height="58" rx="6" class="c-backend" data-animate="node" style="--step:6" stroke-width="1.5"/>
+          <rect x="689" y="128" width="112" height="58" rx="6" class="c-backend" data-animate="node" style="--step:7" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(695 134) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
@@ -5341,7 +5355,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <g id="node-fin" data-node-id="fin" data-node-label="재무관리" tabindex="0" role="button" aria-label="재무관리 포커스, 완료 배치·실제시간, 04 / 읽는 곳" aria-pressed="false" data-node-kind="backend" data-node-sublabel="완료 배치·실제시간" data-node-context="04 / 읽는 곳">
           <title>재무관리 · 완료 배치·실제시간 · 04 / 읽는 곳</title>
           <rect x="689" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="689" y="242" width="112" height="58" rx="6" class="c-backend" data-animate="node" style="--step:7" stroke-width="1.5"/>
+          <rect x="689" y="242" width="112" height="58" rx="6" class="c-backend" data-animate="node" style="--step:8" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(695 248) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
@@ -5351,48 +5365,52 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
         <!-- Flow labels -->
         <g data-detail="context" data-edge-from="att" data-edge-to="srv" data-edge-label="출근자 읽기" data-edge-key="0" data-edge-id="f0">
-          <rect x="174.55" y="185.5" width="65.9" height="16" rx="4" class="c-mask"/>
-          <text x="207.5" y="196.5" class="t-edge-default" font-size="8" text-anchor="middle">출근자 읽기</text>
+          <rect x="174.55" y="181.75" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="207.5" y="192.75" class="t-edge-default" font-size="8" text-anchor="middle">출근자 읽기</text>
         </g>
         <g data-detail="context" data-edge-from="cust" data-edge-to="srv" data-edge-label="거래처 읽기" data-edge-key="1" data-edge-id="f1">
-          <rect x="174.55" y="314.5" width="65.9" height="16" rx="4" class="c-mask"/>
-          <text x="207.5" y="325.5" class="t-edge-default" font-size="8" text-anchor="middle">거래처 읽기</text>
+          <rect x="135.60000000000002" y="324.75" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="168.55" y="335.75" class="t-edge-default" font-size="8" text-anchor="middle">거래처 읽기</text>
         </g>
-        <g data-detail="context" data-edge-from="tab" data-edge-to="srv" data-edge-label="투입·완료" data-edge-key="2" data-edge-id="f2">
-          <rect x="139.39999999999998" y="222" width="56.1" height="16" rx="4" class="c-mask"/>
-          <text x="167.45" y="233" class="t-edge-emphasis" font-size="8" text-anchor="middle">투입·완료</text>
+        <g data-detail="context" data-edge-from="claim" data-edge-to="srv" data-edge-label="클레임 읽기" data-edge-key="2" data-edge-id="f2">
+          <rect x="135.60000000000002" y="440.625" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="168.55" y="451.625" class="t-edge-default" font-size="8" text-anchor="middle">클레임 읽기</text>
         </g>
-        <g data-detail="context" data-edge-from="srv" data-edge-to="db" data-edge-label="진행 기록" data-edge-key="3" data-edge-id="f3">
-          <rect x="286.95" y="308" width="56.1" height="16" rx="4" class="c-mask"/>
-          <text x="315" y="319" class="t-edge-emphasis" font-size="8" text-anchor="middle">진행 기록</text>
+        <g data-detail="context" data-edge-from="tab" data-edge-to="srv" data-edge-label="투입·완료" data-edge-key="3" data-edge-id="f3">
+          <rect x="139.39999999999998" y="214.5" width="56.1" height="16" rx="4" class="c-mask"/>
+          <text x="167.45" y="225.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">투입·완료</text>
         </g>
-        <g data-detail="context" data-edge-from="srv" data-edge-to="log" data-edge-label="완료 기록" data-edge-key="4" data-edge-id="f4">
+        <g data-detail="context" data-edge-from="srv" data-edge-to="db" data-edge-label="진행 기록" data-edge-key="4" data-edge-id="f4">
+          <rect x="286.95" y="311.75" width="56.1" height="16" rx="4" class="c-mask"/>
+          <text x="315" y="322.75" class="t-edge-emphasis" font-size="8" text-anchor="middle">진행 기록</text>
+        </g>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="log" data-edge-label="완료 기록" data-edge-key="5" data-edge-id="f5">
           <rect x="394.45" y="193" width="56.1" height="16" rx="4" class="c-mask"/>
           <text x="422.5" y="204" class="t-edge-emphasis" font-size="8" text-anchor="middle">완료 기록</text>
         </g>
-        <g data-detail="context" data-edge-from="log" data-edge-to="board" data-edge-label="읽기" data-edge-key="5" data-edge-id="f5">
+        <g data-detail="context" data-edge-from="log" data-edge-to="board" data-edge-label="읽기" data-edge-key="6" data-edge-id="f6">
           <rect x="620.5" y="127" width="34" height="16" rx="4" class="c-mask"/>
           <text x="637.5" y="138" class="t-edge-default" font-size="8" text-anchor="middle">읽기</text>
         </g>
-        <g data-detail="context" data-edge-from="log" data-edge-to="fin" data-edge-label="읽기" data-edge-key="6" data-edge-id="f6">
+        <g data-detail="context" data-edge-from="log" data-edge-to="fin" data-edge-label="읽기" data-edge-key="7" data-edge-id="f7">
           <rect x="620.5" y="197.5" width="34" height="16" rx="4" class="c-mask"/>
           <text x="637.5" y="208.5" class="t-edge-default" font-size="8" text-anchor="middle">읽기</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="" data-legend-bridge="">
-          <text x="40" y="456" class="t-primary" font-size="12" font-weight="650">범례</text>
-          <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="476" data-legend-width="112">
-            <path d="M 40 473 L 74 473" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-            <text x="83" y="476" class="t-muted" font-size="10" font-weight="500">주요 데이터</text>
+          <text x="40" y="570" class="t-primary" font-size="12" font-weight="650">범례</text>
+          <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="590" data-legend-width="112">
+            <path d="M 40 587 L 74 587" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+            <text x="83" y="590" class="t-muted" font-size="10" font-weight="500">주요 데이터</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="데이터 저장소" data-legend-x="174" data-legend-baseline="476" data-legend-width="124">
-            <rect x="174" y="468" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
-            <text x="196" y="476" class="t-muted" font-size="10" font-weight="500">데이터 저장소</text>
+          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="데이터 저장소" data-legend-x="174" data-legend-baseline="590" data-legend-width="124">
+            <rect x="174" y="582" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="196" y="590" class="t-muted" font-size="10" font-weight="500">데이터 저장소</text>
           </g>
-          <g data-legend-semantic-kind="default" data-legend-x="320" data-legend-baseline="476" data-legend-width="112">
-            <path d="M 320 473 L 354 473" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-            <text x="363" y="476" class="t-muted" font-size="10" font-weight="500">데이터 흐름</text>
+          <g data-legend-semantic-kind="default" data-legend-x="320" data-legend-baseline="590" data-legend-width="112">
+            <path d="M 320 587 L 354 587" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+            <text x="363" y="590" class="t-muted" font-size="10" font-weight="500">데이터 흐름</text>
           </g>
         </g>
       </svg>
@@ -5580,6 +5598,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <ul>
           <li>작업자가 투입·완료·덜마름을 입력하면 서버 DB에 진행 기록</li>
           <li>완료 때만 시트에 기록하므로 진행 중 배치는 시트에서 안 보임</li>
+          <li>화면 상단에 최근 30일 클레임·특이사항을 깜박이는 배너로 표시</li>
         </ul>
       </div>
 
@@ -5590,7 +5609,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </div>
         <ul>
           <li>시트 쓰기 재시도 30초</li>
-          <li>영업일은 13시 기준으로 전날 처리</li>
+          <li>투입일은 실제 한국시간 날짜(13시 경계 없음), 기록 시트 B열 이름은 &#39;투입일&#39;</li>
           <li>태블릿 앱은 30분마다 업데이트 확인(서버 동작 아님)</li>
         </ul>
       </div>

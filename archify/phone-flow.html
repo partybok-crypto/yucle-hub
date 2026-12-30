@@ -5203,7 +5203,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <!-- Main Diagram -->
     <div class="diagram-container" data-detail-level="read"
          data-preset-badge-editorial-plate="ARCHIFY / 도판 04">
-      <svg viewBox="0 0 853 512" data-reader-fit="intrinsic-height" role="img" lang="ko" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-motion-choreography="stream">
+      <svg viewBox="0 0 853 626" data-reader-fit="intrinsic-height" role="img" lang="ko" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-motion-choreography="stream">
         <title id="archify-diagram-title">회사전화 데이터 흐름</title>
         <desc id="archify-diagram-description">Archify로 생성한 데이터플로우 다이어그램입니다.</desc>
         <!-- Definitions -->
@@ -5229,40 +5229,44 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Data Stages -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="0" x="16" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="0" x="16" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="100" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">01 / 입력·원본</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="1" x="231" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="1" x="231" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="315" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">02 / 회사전화 서버</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="2" x="446" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="2" x="446" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="530" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">03 / 저장</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="3" x="661" y="46" width="168" height="392" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="stage" data-composition-frame-id="3" x="661" y="46" width="168" height="506" rx="10" class="c-lane" stroke-width="1"/>
         <text x="745" y="68" class="t-dim" font-size="9" font-weight="600" text-anchor="middle">04 / 연동</text>
 
         <!-- Flow paths -->
-        <path data-edge-from="st" data-edge-to="srv" data-edge-label="설정·관리" data-edge-key="0" data-edge-id="f0" data-composition-points="156,157;207.5,157;207.5,256;259,256" d="M 156 157 L 207.5 157 L 207.5 256 L 259 256" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="claw" data-edge-to="srv" data-edge-label="통화 이벤트" data-edge-key="1" data-edge-id="f1" data-composition-points="156,271;259,271" d="M 156 271 L 259 271" class="a-emphasis" data-animate="edge" style="--step:1" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="as" data-edge-to="srv" data-edge-label="거래처·클레임" data-edge-key="2" data-edge-id="f2" data-composition-points="156,385;207.5,385;207.5,286;259,286" d="M 156 385 L 207.5 385 L 207.5 286 L 259 286" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="srv" data-edge-to="db" data-edge-label="통화·거래처" data-edge-key="3" data-edge-id="f3" data-composition-points="371,256;422.5,256;422.5,157;474,157" d="M 371 256 L 422.5 256 L 422.5 157 L 474 157" class="a-emphasis" data-animate="edge" style="--step:3" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="srv" data-edge-to="rec" data-edge-label="녹음 보관" data-edge-key="4" data-edge-id="f4" data-composition-points="371,276;474,276" d="M 371 276 L 474 276" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="srv" data-edge-to="ai" data-edge-label="되걸기 문의" data-edge-key="5" data-edge-id="f5" data-composition-points="371,266;459,266;459,227;665,227;665,157;689,157" d="M 371 266 L 459 266 L 459 227 L 665 227 L 665 157 L 689 157" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="srv" data-edge-to="sms" data-edge-label="부재중" data-edge-key="6" data-edge-id="f6" data-composition-points="371,286;459,286;459,227;665,227;665,271;689,271" d="M 371 286 L 459 286 L 459 227 L 665 227 L 665 271 L 689 271" class="a-dashed" data-animate="edge" style="--step:6" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
+        <path data-edge-from="st" data-edge-to="srv" data-edge-label="접수·설정" data-edge-key="0" data-edge-id="f0" data-composition-points="173.5,157;216.25,157;216.25,248.5;259,248.5" d="M 173.5 157 L 216.25 157 L 216.25 248.5 L 259 248.5" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="claw" data-edge-to="srv" data-edge-label="통화 이벤트" data-edge-key="1" data-edge-id="f1" data-composition-points="156,263.5;259,263.5" d="M 156 263.5 L 259 263.5" class="a-emphasis" data-animate="edge" style="--step:1" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="sales" data-edge-to="srv" data-edge-label="거래처·직원" data-edge-key="2" data-edge-id="f2" data-composition-points="163,385;211,385;211,278.5;259,278.5" d="M 163 385 L 211 385 L 211 278.5 L 259 278.5" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="as" data-edge-to="srv" data-edge-label="클레임·작업기록" data-edge-key="3" data-edge-id="f3" data-composition-points="156,499;207.5,499;207.5,293.5;259,293.5" d="M 156 499 L 207.5 499 L 207.5 293.5 L 259 293.5" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="srv" data-edge-to="db" data-edge-label="통화·클레임" data-edge-key="4" data-edge-id="f4" data-composition-points="371,248.5;419,248.5;419,157;467,157" d="M 371 248.5 L 419 248.5 L 419 157 L 467 157" class="a-emphasis" data-animate="edge" style="--step:4" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="srv" data-edge-to="rec" data-edge-label="녹음 보관" data-edge-key="5" data-edge-id="f5" data-composition-points="371,263.5;474,263.5" d="M 371 263.5 L 474 263.5" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="srv" data-edge-to="gs" data-edge-label="안내 자료" data-edge-key="6" data-edge-id="f6" data-composition-points="371,286;422.5,286;422.5,385;474,385" d="M 371 286 L 422.5 286 L 422.5 385 L 474 385" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="srv" data-edge-to="bk" data-edge-label="하루 1회" data-edge-key="7" data-edge-id="f7" data-composition-points="371,293.5;422.5,293.5;422.5,499;474,499" d="M 371 293.5 L 422.5 293.5 L 422.5 499 L 474 499" class="a-dashed" data-animate="edge" style="--step:7" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
+        <path data-edge-from="srv" data-edge-to="ai" data-edge-label="되걸기 문의" data-edge-key="8" data-edge-id="f8" data-composition-points="371,256;452,256;452,227;665,227;665,157;689,157" d="M 371 256 L 452 256 L 452 227 L 665 227 L 665 157 L 689 157" class="a-default" data-animate="edge" style="--step:8" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="srv" data-edge-to="sms" data-edge-label="알림톡·문자" data-edge-key="9" data-edge-id="f9" data-composition-points="371,271;452,271;452,227;658,227;658,271;682,271" d="M 371 271 L 452 271 L 452 227 L 658 227 L 658 271 L 682 271" class="a-emphasis" data-animate="edge" style="--step:9" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="srv" data-edge-to="bd" data-edge-label="분실·조치·거래처" data-edge-key="10" data-edge-id="f10" data-composition-points="371,278.5;452,278.5;452,341;658,341;658,385;682,385" d="M 371 278.5 L 452 278.5 L 452 341 L 658 341 L 658 385 L 682 385" class="a-default" data-animate="edge" style="--step:10" stroke-width="1.4" marker-end="url(#arrowhead)"/>
 
         <!-- Nodes -->
-        <g id="node-st" data-node-id="st" data-node-label="직원 화면" tabindex="0" role="button" aria-label="직원 화면 포커스, 수신 ON/OFF·거래처, 01 / 입력·원본" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="수신 ON/OFF·거래처" data-node-context="01 / 입력·원본">
-          <title>직원 화면 · 수신 ON/OFF·거래처 · 01 / 입력·원본</title>
-          <rect x="44" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="44" y="128" width="112" height="58" rx="6" class="c-frontend" data-animate="node" style="--step:0" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(50 134) scale(0.6875)">
+        <g id="node-st" data-node-id="st" data-node-label="직원 화면" tabindex="0" role="button" aria-label="직원 화면 포커스, 수신 ON/OFF·클레임 접수·안내 문자, 01 / 입력·원본" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="수신 ON/OFF·클레임 접수·안내 문자" data-node-context="01 / 입력·원본">
+          <title>직원 화면 · 수신 ON/OFF·클레임 접수·안내 문자 · 01 / 입력·원본</title>
+          <rect x="26.5" y="128" width="147" height="58" rx="6" class="c-mask"/>
+          <rect x="26.5" y="128" width="147" height="58" rx="6" class="c-frontend" data-animate="node" style="--step:0" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="frontend" class="semantic-sigil s-frontend" transform="translate(32.5 134) scale(0.6875)">
             <rect x="2" y="3" width="12" height="10" rx="2"/>
             <path d="M2 6.5h12"/>
             <circle cx="4.1" cy="4.8" r=".7" class="sigil-fill"/>
             <circle cx="6.3" cy="4.8" r=".7" class="sigil-fill"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="100" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">직원 화면</text>
-          <text data-detail="context" x="100" y="165" class="t-muted" font-size="7" text-anchor="middle">수신 ON/OFF·거래처</text>
+          <text data-detail="context" x="100" y="165" class="t-muted" font-size="7" text-anchor="middle">수신 ON/OFF·클레임 접수·안내 문자</text>
         </g>
 
         <g id="node-claw" data-node-id="claw" data-node-label="ClawOps 통화" tabindex="0" role="button" aria-label="ClawOps 통화 포커스, 수신·부재중 웹훅, 01 / 입력·원본" aria-pressed="false" data-node-kind="external" data-node-sublabel="수신·부재중 웹훅" data-node-context="01 / 입력·원본">
@@ -5277,44 +5281,55 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <text data-detail="context" x="100" y="279" class="t-muted" font-size="7" text-anchor="middle">수신·부재중 웹훅</text>
         </g>
 
-        <g id="node-as" data-node-id="as" data-node-label="Apps Script" tabindex="0" role="button" aria-label="Apps Script 포커스, 거래처 10분·클레임 1분, 01 / 입력·원본" aria-pressed="false" data-node-kind="external" data-node-sublabel="거래처 10분·클레임 1분" data-node-context="01 / 입력·원본">
-          <title>Apps Script · 거래처 10분·클레임 1분 · 01 / 입력·원본</title>
-          <rect x="44" y="356" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="44" y="356" width="112" height="58" rx="6" class="c-external" data-animate="node" style="--step:2" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(50 362) scale(0.6875)">
+        <g id="node-sales" data-node-id="sales" data-node-label="영업 허브" tabindex="0" role="button" aria-label="영업 허브 포커스, 주소록→거래처 10분·직원 이름, 01 / 입력·원본" aria-pressed="false" data-node-kind="backend" data-node-sublabel="주소록→거래처 10분·직원 이름" data-node-context="01 / 입력·원본">
+          <title>영업 허브 · 주소록→거래처 10분·직원 이름 · 01 / 입력·원본</title>
+          <rect x="37" y="356" width="126" height="58" rx="6" class="c-mask"/>
+          <rect x="37" y="356" width="126" height="58" rx="6" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(43 362) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="100" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">영업 허브</text>
+          <text data-detail="context" x="100" y="393" class="t-muted" font-size="7" text-anchor="middle">주소록→거래처 10분·직원 이름</text>
+        </g>
+
+        <g id="node-as" data-node-id="as" data-node-label="Apps Script" tabindex="0" role="button" aria-label="Apps Script 포커스, 클레임이력 1분·작업 25분, 01 / 입력·원본" aria-pressed="false" data-node-kind="external" data-node-sublabel="클레임이력 1분·작업 25분" data-node-context="01 / 입력·원본">
+          <title>Apps Script · 클레임이력 1분·작업 25분 · 01 / 입력·원본</title>
+          <rect x="44" y="470" width="112" height="58" rx="6" class="c-mask"/>
+          <rect x="44" y="470" width="112" height="58" rx="6" class="c-external" data-animate="node" style="--step:3" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(50 476) scale(0.6875)">
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="100" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">Apps Script</text>
-          <text data-detail="context" x="100" y="393" class="t-muted" font-size="7" text-anchor="middle">거래처 10분·클레임 1분</text>
+          <text data-node-label="" data-detail-anchor="" x="100" y="491" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">Apps Script</text>
+          <text data-detail="context" x="100" y="507" class="t-muted" font-size="7" text-anchor="middle">클레임이력 1분·작업 25분</text>
         </g>
 
         <g id="node-srv" data-node-id="srv" data-node-label="회사전화 서버" tabindex="0" role="button" aria-label="회사전화 서버 포커스, 02 / 회사전화 서버" aria-pressed="false" data-node-kind="backend" data-node-context="02 / 회사전화 서버">
           <title>회사전화 서버 · 02 / 회사전화 서버</title>
-          <rect x="259" y="240" width="112" height="62" rx="6" class="c-mask"/>
-          <rect x="259" y="240" width="112" height="62" rx="6" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(265 246) scale(0.6875)">
+          <rect x="259" y="232.5" width="112" height="77" rx="6" class="c-mask"/>
+          <rect x="259" y="232.5" width="112" height="77" rx="6" class="c-backend" data-animate="node" style="--step:1" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(265 238.5) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
           <text data-node-label="" x="317" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">회사전화 서버</text>
         </g>
 
-        <g id="node-db" data-node-id="db" data-node-label="전화 DB" tabindex="0" role="button" aria-label="전화 DB 포커스, phone.db, 03 / 저장" aria-pressed="false" data-node-kind="database" data-node-sublabel="phone.db" data-node-context="03 / 저장">
-          <title>전화 DB · phone.db · 03 / 저장</title>
-          <rect x="474" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="474" y="128" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:4" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(480 134) scale(0.6875)">
+        <g id="node-db" data-node-id="db" data-node-label="전화 DB" tabindex="0" role="button" aria-label="전화 DB 포커스, phone.db: 통화·거래처·클레임, 03 / 저장" aria-pressed="false" data-node-kind="database" data-node-sublabel="phone.db: 통화·거래처·클레임" data-node-context="03 / 저장">
+          <title>전화 DB · phone.db: 통화·거래처·클레임 · 03 / 저장</title>
+          <rect x="467" y="128" width="126" height="58" rx="6" class="c-mask"/>
+          <rect x="467" y="128" width="126" height="58" rx="6" class="c-database" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(473 134) scale(0.6875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="530" y="149" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">전화 DB</text>
-          <text data-detail="context" x="530" y="165" class="t-muted" font-size="7" text-anchor="middle">phone.db</text>
+          <text data-detail="context" x="530" y="165" class="t-muted" font-size="7" text-anchor="middle">phone.db: 통화·거래처·클레임</text>
         </g>
 
         <g id="node-rec" data-node-id="rec" data-node-label="녹음 파일" tabindex="0" role="button" aria-label="녹음 파일 포커스, recordings/, 03 / 저장" aria-pressed="false" data-node-kind="database" data-node-sublabel="recordings/" data-node-context="03 / 저장">
           <title>녹음 파일 · recordings/ · 03 / 저장</title>
           <rect x="474" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="474" y="242" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <rect x="474" y="242" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:6" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(480 248) scale(0.6875)">
             <ellipse cx="8" cy="4" rx="5" ry="2"/>
             <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
@@ -5323,10 +5338,35 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <text data-detail="context" x="530" y="279" class="t-muted" font-size="7" text-anchor="middle">recordings/</text>
         </g>
 
+        <g id="node-gs" data-node-id="gs" data-node-label="안내 문자 DB" tabindex="0" role="button" aria-label="안내 문자 DB 포커스, guide-sms.sqlite3·영상, 03 / 저장" aria-pressed="false" data-node-kind="database" data-node-sublabel="guide-sms.sqlite3·영상" data-node-context="03 / 저장">
+          <title>안내 문자 DB · guide-sms.sqlite3·영상 · 03 / 저장</title>
+          <rect x="474" y="356" width="112" height="58" rx="6" class="c-mask"/>
+          <rect x="474" y="356" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:7" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(480 362) scale(0.6875)">
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="530" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">안내 문자 DB</text>
+          <text data-detail="context" x="530" y="393" class="t-muted" font-size="7" text-anchor="middle">guide-sms.sqlite3·영상</text>
+        </g>
+
+        <g id="node-bk" data-node-id="bk" data-node-label="PC 백업" tabindex="0" role="button" aria-label="PC 백업 포커스, 매일 14:00 내려받기, 03 / 저장" aria-pressed="false" data-node-kind="database" data-node-sublabel="매일 14:00 내려받기" data-node-tag="30개" data-node-context="03 / 저장">
+          <title>PC 백업 · 매일 14:00 내려받기 · 03 / 저장 · 30개</title>
+          <rect x="474" y="470" width="112" height="58" rx="6" class="c-mask"/>
+          <rect x="474" y="470" width="112" height="58" rx="6" class="c-database" data-animate="node" style="--step:8" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="database" class="semantic-sigil s-database" transform="translate(480 476) scale(0.6875)">
+            <ellipse cx="8" cy="4" rx="5" ry="2"/>
+            <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="530" y="491" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">PC 백업</text>
+          <text data-detail="context" x="530" y="507" class="t-muted" font-size="7" text-anchor="middle">매일 14:00 내려받기</text>
+        <text data-detail="fine" x="530" y="517" class="t-database" font-size="7" text-anchor="middle">30개</text>
+        </g>
+
         <g id="node-ai" data-node-id="ai" data-node-label="AI 전화상담" tabindex="0" role="button" aria-label="AI 전화상담 포커스, 되걸기 문의·번호목록, 04 / 연동" aria-pressed="false" data-node-kind="backend" data-node-sublabel="되걸기 문의·번호목록" data-node-context="04 / 연동">
           <title>AI 전화상담 · 되걸기 문의·번호목록 · 04 / 연동</title>
           <rect x="689" y="128" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="689" y="128" width="112" height="58" rx="6" class="c-backend" data-animate="node" style="--step:6" stroke-width="1.5"/>
+          <rect x="689" y="128" width="112" height="58" rx="6" class="c-backend" data-animate="node" style="--step:9" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(695 134) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
@@ -5334,66 +5374,93 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <text data-detail="context" x="745" y="165" class="t-muted" font-size="7" text-anchor="middle">되걸기 문의·번호목록</text>
         </g>
 
-        <g id="node-sms" data-node-id="sms" data-node-label="솔라피" tabindex="0" role="button" aria-label="솔라피 포커스, 부재중 문자, 04 / 연동" aria-pressed="false" data-node-kind="external" data-node-sublabel="부재중 문자" data-node-context="04 / 연동">
-          <title>솔라피 · 부재중 문자 · 04 / 연동</title>
-          <rect x="689" y="242" width="112" height="58" rx="6" class="c-mask"/>
-          <rect x="689" y="242" width="112" height="58" rx="6" class="c-external" data-animate="node" style="--step:7" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(695 248) scale(0.6875)">
+        <g id="node-sms" data-node-id="sms" data-node-label="솔라피" tabindex="0" role="button" aria-label="솔라피 포커스, 부재중 문자·알림톡·안내 문자, 04 / 연동" aria-pressed="false" data-node-kind="external" data-node-sublabel="부재중 문자·알림톡·안내 문자" data-node-context="04 / 연동">
+          <title>솔라피 · 부재중 문자·알림톡·안내 문자 · 04 / 연동</title>
+          <rect x="682" y="242" width="126" height="58" rx="6" class="c-mask"/>
+          <rect x="682" y="242" width="126" height="58" rx="6" class="c-external" data-animate="node" style="--step:10" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(688 248) scale(0.6875)">
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
           <text data-node-label="" data-detail-anchor="" x="745" y="263" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">솔라피</text>
-          <text data-detail="context" x="745" y="279" class="t-muted" font-size="7" text-anchor="middle">부재중 문자</text>
+          <text data-detail="context" x="745" y="279" class="t-muted" font-size="7" text-anchor="middle">부재중 문자·알림톡·안내 문자</text>
+        </g>
+
+        <g id="node-bd" data-node-id="bd" data-node-label="전광판" tabindex="0" role="button" aria-label="전광판 포커스, 분실 사진·조치 표시·Q열 번호, 04 / 연동" aria-pressed="false" data-node-kind="backend" data-node-sublabel="분실 사진·조치 표시·Q열 번호" data-node-context="04 / 연동">
+          <title>전광판 · 분실 사진·조치 표시·Q열 번호 · 04 / 연동</title>
+          <rect x="682" y="356" width="126" height="58" rx="6" class="c-mask"/>
+          <rect x="682" y="356" width="126" height="58" rx="6" class="c-backend" data-animate="node" style="--step:11" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(688 362) scale(0.6875)">
+            <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="745" y="377" class="t-primary" font-size="10" font-weight="600" text-anchor="middle">전광판</text>
+          <text data-detail="context" x="745" y="393" class="t-muted" font-size="7" text-anchor="middle">분실 사진·조치 표시·Q열 번호</text>
         </g>
 
         <!-- Flow labels -->
-        <g data-detail="context" data-edge-from="st" data-edge-to="srv" data-edge-label="설정·관리" data-edge-key="0" data-edge-id="f0">
-          <rect x="179.45" y="185.5" width="56.1" height="16" rx="4" class="c-mask"/>
-          <text x="207.5" y="196.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">설정·관리</text>
+        <g data-detail="context" data-edge-from="st" data-edge-to="srv" data-edge-label="접수·설정" data-edge-key="0" data-edge-id="f0">
+          <rect x="188.2" y="181.75" width="56.1" height="16" rx="4" class="c-mask"/>
+          <text x="216.25" y="192.75" class="t-edge-emphasis" font-size="8" text-anchor="middle">접수·설정</text>
         </g>
         <g data-detail="context" data-edge-from="claw" data-edge-to="srv" data-edge-label="통화 이벤트" data-edge-key="1" data-edge-id="f1">
-          <rect x="129.60000000000002" y="222" width="65.9" height="16" rx="4" class="c-mask"/>
-          <text x="162.55" y="233" class="t-edge-emphasis" font-size="8" text-anchor="middle">통화 이벤트</text>
+          <rect x="129.60000000000002" y="214.5" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="162.55" y="225.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">통화 이벤트</text>
         </g>
-        <g data-detail="context" data-edge-from="as" data-edge-to="srv" data-edge-label="거래처·클레임" data-edge-key="2" data-edge-id="f2">
-          <rect x="169.65" y="314.5" width="75.7" height="16" rx="4" class="c-mask"/>
-          <text x="207.5" y="325.5" class="t-edge-default" font-size="8" text-anchor="middle">거래처·클레임</text>
+        <g data-detail="context" data-edge-from="sales" data-edge-to="srv" data-edge-label="거래처·직원" data-edge-key="2" data-edge-id="f2">
+          <rect x="217" y="324.75" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="249.95" y="335.75" class="t-edge-default" font-size="8" text-anchor="middle">거래처·직원</text>
         </g>
-        <g data-detail="context" data-edge-from="srv" data-edge-to="db" data-edge-label="통화·거래처" data-edge-key="3" data-edge-id="f3">
-          <rect x="389.55" y="185.5" width="65.9" height="16" rx="4" class="c-mask"/>
-          <text x="422.5" y="196.5" class="t-edge-emphasis" font-size="8" text-anchor="middle">통화·거래처</text>
+        <g data-detail="context" data-edge-from="as" data-edge-to="srv" data-edge-label="클레임·작업기록" data-edge-key="3" data-edge-id="f3">
+          <rect x="213.5" y="389.25" width="85.5" height="16" rx="4" class="c-mask"/>
+          <text x="256.25" y="400.25" class="t-edge-default" font-size="8" text-anchor="middle">클레임·작업기록</text>
         </g>
-        <g data-detail="context" data-edge-from="srv" data-edge-to="rec" data-edge-label="녹음 보관" data-edge-key="4" data-edge-id="f4">
-          <rect x="404.7" y="294" width="56.1" height="16" rx="4" class="c-mask"/>
-          <text x="432.75" y="305" class="t-edge-default" font-size="8" text-anchor="middle">녹음 보관</text>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="db" data-edge-label="통화·클레임" data-edge-key="4" data-edge-id="f4">
+          <rect x="386.05" y="181.75" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="419" y="192.75" class="t-edge-emphasis" font-size="8" text-anchor="middle">통화·클레임</text>
         </g>
-        <g data-detail="context" data-edge-from="srv" data-edge-to="ai" data-edge-label="되걸기 문의" data-edge-key="5" data-edge-id="f5">
-          <rect x="529.05" y="207" width="65.9" height="16" rx="4" class="c-mask"/>
-          <text x="562" y="218" class="t-edge-default" font-size="8" text-anchor="middle">되걸기 문의</text>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="rec" data-edge-label="녹음 보관" data-edge-key="5" data-edge-id="f5">
+          <rect x="354.4" y="214.5" width="56.1" height="16" rx="4" class="c-mask"/>
+          <text x="382.45" y="225.5" class="t-edge-default" font-size="8" text-anchor="middle">녹음 보관</text>
         </g>
-        <g data-detail="context" data-edge-from="srv" data-edge-to="sms" data-edge-label="부재중" data-edge-key="6" data-edge-id="f6">
-          <rect x="361.3" y="304" width="41.4" height="16" rx="4" class="c-mask"/>
-          <text x="382" y="315" class="t-edge-dashed" font-size="8" text-anchor="middle">부재중</text>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="gs" data-edge-label="안내 자료" data-edge-key="6" data-edge-id="f6">
+          <rect x="360.4" y="328.5" width="56.1" height="16" rx="4" class="c-mask"/>
+          <text x="388.45" y="339.5" class="t-edge-default" font-size="8" text-anchor="middle">안내 자료</text>
+        </g>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="bk" data-edge-label="하루 1회" data-edge-key="7" data-edge-id="f7">
+          <rect x="365.29999999999995" y="389.25" width="51.2" height="16" rx="4" class="c-mask"/>
+          <text x="390.9" y="400.25" class="t-edge-dashed" font-size="8" text-anchor="middle">하루 1회</text>
+        </g>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="ai" data-edge-label="되걸기 문의" data-edge-key="8" data-edge-id="f8">
+          <rect x="525.55" y="207" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="558.5" y="218" class="t-edge-default" font-size="8" text-anchor="middle">되걸기 문의</text>
+        </g>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="sms" data-edge-label="알림톡·문자" data-edge-key="9" data-edge-id="f9">
+          <rect x="444.8" y="207" width="65.9" height="16" rx="4" class="c-mask"/>
+          <text x="477.75" y="218" class="t-edge-emphasis" font-size="8" text-anchor="middle">알림톡·문자</text>
+        </g>
+        <g data-detail="context" data-edge-from="srv" data-edge-to="bd" data-edge-label="분실·조치·거래처" data-edge-key="10" data-edge-id="f10">
+          <rect x="561.3" y="321" width="90.4" height="16" rx="4" class="c-mask"/>
+          <text x="606.5" y="332" class="t-edge-default" font-size="8" text-anchor="middle">분실·조치·거래처</text>
         </g>
 
         <!-- Legend -->
         <g data-legend="" data-legend-bridge="">
-          <text x="40" y="456" class="t-primary" font-size="12" font-weight="650">범례</text>
-          <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="476" data-legend-width="112">
-            <path d="M 40 473 L 74 473" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-            <text x="83" y="476" class="t-muted" font-size="10" font-weight="500">주요 데이터</text>
+          <text x="40" y="570" class="t-primary" font-size="12" font-weight="650">범례</text>
+          <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="590" data-legend-width="112">
+            <path d="M 40 587 L 74 587" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+            <text x="83" y="590" class="t-muted" font-size="10" font-weight="500">주요 데이터</text>
           </g>
-          <g data-legend-semantic-kind="dashed" data-legend-x="174" data-legend-baseline="476" data-legend-width="112">
-            <path d="M 174 473 L 208 473" class="a-dashed" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
-            <text x="217" y="476" class="t-muted" font-size="10" font-weight="500">비동기 배치</text>
+          <g data-legend-semantic-kind="dashed" data-legend-x="174" data-legend-baseline="590" data-legend-width="112">
+            <path d="M 174 587 L 208 587" class="a-dashed" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
+            <text x="217" y="590" class="t-muted" font-size="10" font-weight="500">비동기 배치</text>
           </g>
-          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="데이터 저장소" data-legend-x="308" data-legend-baseline="476" data-legend-width="124">
-            <rect x="308" y="468" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
-            <text x="330" y="476" class="t-muted" font-size="10" font-weight="500">데이터 저장소</text>
+          <g data-legend-semantic-kind="database" data-legend-kind="database" data-legend-label="데이터 저장소" data-legend-x="308" data-legend-baseline="590" data-legend-width="124">
+            <rect x="308" y="582" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="330" y="590" class="t-muted" font-size="10" font-weight="500">데이터 저장소</text>
           </g>
-          <g data-legend-semantic-kind="default" data-legend-x="454" data-legend-baseline="476" data-legend-width="112">
-            <path d="M 454 473 L 488 473" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-            <text x="497" y="476" class="t-muted" font-size="10" font-weight="500">데이터 흐름</text>
+          <g data-legend-semantic-kind="default" data-legend-x="454" data-legend-baseline="590" data-legend-width="112">
+            <path d="M 454 587 L 488 587" class="a-default" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+            <text x="497" y="590" class="t-muted" font-size="10" font-weight="500">데이터 흐름</text>
           </g>
         </g>
       </svg>
@@ -5580,7 +5647,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </div>
         <ul>
           <li>ClawOps 통화 이벤트를 받아 기록하고 녹음을 보관</li>
-          <li>새 전화마다 AI 상담에 되걸기 여부를 묻고(4초 안에 답 없으면 직원 연결), 60초마다 번호 목록을 캐시</li>
+          <li>통화 후 클레임을 접수하면 거래처에 알림톡을 보내고 조치 완료를 전광판에 표시</li>
+          <li>새 전화마다 AI 상담에 되걸기 여부를 묻고(2.5초 안에 답 없으면 직원 연결, 같은 번호는 5분간 다시 묻지 않음), 60초마다 번호 목록을 캐시</li>
         </ul>
       </div>
 
@@ -5591,6 +5659,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </div>
         <ul>
           <li>통화 후 20초·90초·5분·15분 간격으로 녹음·받아쓰기·요약 재시도</li>
+          <li>알림톡이 실패하면 40초·2분·10분 뒤 문자로 대체, 템플릿 승인 상태는 30분마다 확인</li>
+          <li>미조치 클레임은 매일 오전 9시 이후 푸시</li>
           <li>수신이 AI일 때는 부재중 문자를 생략</li>
           <li>시트 동기화 멈춤은 10분 주기로 감시</li>
         </ul>
